@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tejaswini H | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <h1 class="logo">Tejaswini H</h1>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="panel">
+      <h2>Hi, I'm Teju 👋</h2>
+      <p>A BCA student passionate about web development and Python programming.</p>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <p>I am a BCA student skilled in HTML, CSS, JavaScript & Python. I love building creative web pages.</p>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>Registration Form Validation</h3>
+        <p>HTML form with JavaScript validation for inputs like email and checkbox.</p>
+      </div>
+
+      <div class="project">
+        <h3>Course Selection Form</h3>
+        <p>Simple HTML select and option tags to choose courses in a registration page.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact Me</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Type your message here" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <p id="responseMsg" class="response"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Tejaswini H | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript Link -->
+  <script src="script.js"></script>
+</body>
+</html>
